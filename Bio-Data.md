@@ -5,7 +5,7 @@
 * Email: 01fe23bec277@kletech.ac.in.
 * Interests:Reading novels
 * Special skills:Craft making
-* Github:https://gethub.com/pavitra-indi
+* Github:https://github.com/pavitra-indi
 
 
 # Student 2
