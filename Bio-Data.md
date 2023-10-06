@@ -37,7 +37,7 @@
 * Linkedin: 
 
 # Student 5
-Image:
+* Image:
 * Name: Basavant Mahalingapur
 * Address: Kle Technological University, Vidyanagar, Hubballi.
 * Interest: 
