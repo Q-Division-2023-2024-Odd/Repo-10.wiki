@@ -31,8 +31,8 @@
 * Image:
 * Name: Prajwal Hurakadli
 * Address: Kle Technological University, Vidyanagar, Hubballi.
-* Interest: 
-* Special skills:
+* Interest: Science and Technology,Psychology.
+* Special skills: 
 * Github: https://github.com/01fe23bcs271
 * Linkedin: 
 
