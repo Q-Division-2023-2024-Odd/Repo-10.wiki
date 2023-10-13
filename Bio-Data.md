@@ -1,12 +1,12 @@
 # Student 1
 * Image:https://avatars.githubusercontent.com/u/146122613?v=4
 * Name: Pavitra V Indi
-* Address: Kle Technological University, Hubli
+* Address: Kle Technological University, Vidyanagar, Hubballi.
 * Email: 01fe23bec277@kletech.ac.in.
 * Interests:Reading novels
 * Special skills:Craft making
 * Github:https://github.com/pavitra-indi
-
+* Linkedin: 
 
 # Student 2
 * Image :
