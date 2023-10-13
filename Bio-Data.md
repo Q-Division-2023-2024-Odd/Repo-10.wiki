@@ -22,6 +22,7 @@
 * Image: 
 * Name: Harsha B Hosamani
 * Address: Kle Technological University, Vidyanagar, Hubballi.
+* Email: 01fe23bcs264@kletech.ac.in
 * Interest: Solving Puzzles, Solving Maths, Playing different games.
 * Special skills: Dividing bigger topics into subtopics.
 * Github: https://github.com/01fe23bcs264
@@ -31,6 +32,7 @@
 * Image:
 * Name: Prajwal Hurakadli
 * Address: Kle Technological University, Vidyanagar, Hubballi.
+* Email: 01fe23bcs271@kletech.ac.in
 * Interest: Science and Technology,Psychology.
 * Special skills: 
 * Github: https://github.com/01fe23bcs271
@@ -40,6 +42,7 @@
 * Image:
 * Name: Basavant Mahalingapur
 * Address: Kle Technological University, Vidyanagar, Hubballi.
+* Email: 01fe23bcs272@kletech.ac.in
 * Interest: 
 * Special skills: 
 * Github: https://github.com/01fe23bcs272
