@@ -1,0 +1,1 @@
+Design a semi-automatic pet toy that is movable and rechargeable, should be carbon-based or fiber, and be safe as well as user-friendly for kids from all perspectives.
